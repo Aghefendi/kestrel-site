@@ -53,3 +53,4 @@ main > .wrap > h2:first-child { margin-top: 0; }
 .muted { color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding: 22px 0 40px; font-size: 14px; color: var(--muted); }
 footer a { margin-right: 18px; }
+.moved { background: var(--card); border: 1px solid var(--amber); border-radius: 14px; padding: 12px 16px; margin: 0 0 28px; }
